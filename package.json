@@ -1,13 +1,14 @@
 {
   "name": "appium-mobile-web",
   "version": "1.0.0",
-  "description": "",
+  "description": "Cross-platform Appium mobile web automation framework",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
   "type": "commonjs",
+  "scripts": {
+    "test:android": "node tests/android/chrome-test.js",
+    "test:iphone": "node tests/ios/iphone-safari-test.js",
+    "test:ipad": "node tests/ios/ipad-safari-test.js"
+  },
   "dependencies": {
     "webdriverio": "^10.2.0"
   }
